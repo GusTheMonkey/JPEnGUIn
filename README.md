@@ -1,2 +1,2 @@
-# PEnGUI
-Platformer Engine GUI
+# JPEnGUIn
+Java Platformer Engine and Graphical User Interface
