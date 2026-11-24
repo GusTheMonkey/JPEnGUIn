@@ -1,0 +1,21 @@
+{
+  "format": "pingu",
+  "version": 1,
+  "name": "Level 1",
+
+  "player": { "x": 100, "y": 100 },
+
+  "goal": { "x": 440, "y": 140 },
+
+  "platforms": [
+    { "x": 50,  "y": 200, "width": 1000, "height": 100 },
+    { "x": 50,  "y": 100, "width": 50,   "height": 500 },
+    { "x": 500, "y": 100, "width": 50,   "height": 500 }
+  ],
+
+  "enemies": [
+    { "type": "goomba",  "x": 300, "y": 100 },
+    { "type": "swooper", "x": 400, "y": 100 },
+    { "type": "crusher", "x": 400, "y": 100 }
+  ]
+}
